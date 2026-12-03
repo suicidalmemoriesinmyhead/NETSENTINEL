@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#080B10" />
+  <g id="header" data-pptx-bounds="70 48 1140 140">
+    <text x="74" y="77" font-size="16" fill="#00E5FF">БЛИЗКАЯ КАЖДОМУ ТЕМА</text>
+    <text x="70" y="136" font-size="44" font-weight="700" fill="#EBF2FC">Почему я выбрал эту тему</text>
+    <text x="74" y="174" font-size="22" fill="#98A8C0">В одной домашней сети рядом оказываются самые разные устройства.</text>
+  </g>
+  <g id="device-cards" data-pptx-bounds="70 230 1140 300">
+    <rect x="70" y="230" width="260" height="250" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <rect x="352" y="230" width="260" height="250" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <rect x="634" y="230" width="260" height="250" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <rect x="916" y="230" width="260" height="250" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <rect x="161" y="270" width="78" height="112" fill="none" stroke="#00E5FF" stroke-width="4" />
+    <line x1="176" y1="289" x2="224" y2="289" stroke="#2979FF" stroke-width="3" />
+    <circle cx="200" cy="365" r="5" fill="#00E5FF" />
+    <text x="200" y="440" text-anchor="middle" font-size="22" fill="#EBF2FC">Телефон</text>
+    <rect x="445" y="275" width="74" height="87" fill="none" stroke="#00E5FF" stroke-width="4" />
+    <line x1="430" y1="376" x2="534" y2="376" stroke="#2979FF" stroke-width="5" />
+    <line x1="445" y1="362" x2="430" y2="376" stroke="#2979FF" stroke-width="3" />
+    <line x1="519" y1="362" x2="534" y2="376" stroke="#2979FF" stroke-width="3" />
+    <text x="482" y="440" text-anchor="middle" font-size="22" fill="#EBF2FC">Компьютер</text>
+    <rect x="690" y="279" width="149" height="87" fill="none" stroke="#00E5FF" stroke-width="4" />
+    <line x1="754" y1="367" x2="774" y2="387" stroke="#2979FF" stroke-width="4" />
+    <line x1="734" y1="388" x2="794" y2="388" stroke="#2979FF" stroke-width="4" />
+    <text x="764" y="440" text-anchor="middle" font-size="22" fill="#EBF2FC">Телевизор</text>
+    <rect x="999" y="278" width="88" height="118" fill="none" stroke="#00E5FF" stroke-width="4" />
+    <circle cx="1021" cy="354" r="5" fill="#2979FF" />
+    <circle cx="1065" cy="354" r="5" fill="#2979FF" />
+    <line x1="1014" y1="332" x2="1035" y2="332" stroke="#2979FF" stroke-width="4" />
+    <line x1="1024" y1="322" x2="1024" y2="342" stroke="#2979FF" stroke-width="4" />
+    <text x="1043" y="440" text-anchor="middle" font-size="22" fill="#EBF2FC">Приставка</text>
+  </g>
+  <g id="takeaway" data-pptx-bounds="70 550 1140 65">
+    <line x1="72" y1="550" x2="1208" y2="550" stroke="#00E5FF" stroke-width="2" />
+    <text x="74" y="593" font-size="22" fill="#EBF2FC">Когда устройств много, понять, что именно подключено, бывает непросто.</text>
+  </g>
+  <g id="footer" data-pptx-bounds="64 646 1152 48">
+    <line x1="64" y1="652" x2="1216" y2="652" stroke="#222E42" stroke-width="1" />
+    <text x="68" y="684" font-size="16" fill="#98A8C0">NETSENTINEL</text>
+    <text x="1192" y="684" text-anchor="end" font-size="16" fill="#98A8C0">02 / 09</text>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #080b10; color: #ebf2fc; font-family: "Segoe UI", Inter, Arial, sans-serif; }
+    .overview-title { position: absolute; left: 150px; top: 250px; width: 520px; font-size: 82px; line-height: 1.08; letter-spacing: -.04em; font-weight: 700; }
+    .overview-copy { position: absolute; left: 155px; top: 620px; width: 475px; color: #98a8c0; font-size: 37px; line-height: 1.28; }
+    .overview-frame { position: absolute; left: 700px; top: 132px; width: 1070px; height: 790px; border: 1px solid #222e42; border-radius: 12px; background: #0f141d; overflow: hidden; }
+    .overview-toolbar { height: 78px; display: flex; align-items: center; padding: 0 30px; border-bottom: 1px solid #222e42; background: #0f141d; }
+    .overview-brand { color: #00e5ff; font-size: 29px; font-weight: 700; }
+    .overview-version { margin-left: 18px; color: #62728c; font-size: 28px; }
+    .overview-body { display: flex; height: 710px; }
+    .overview-nav { width: 350px; padding: 20px 14px; background: #0b0f16; border-right: 1px solid #222e42; }
+    .overview-navtitle { padding: 8px 12px 12px; color: #62728c; font-size: 28px; font-weight: 700; letter-spacing: .04em; }
+    .overview-item { height: 51px; display: flex; align-items: center; margin: 3px 0; padding: 0 13px; color: #98a8c0; font-size: 28px; border-left: 3px solid transparent; }
+    .overview-item.active { color: #ebf2fc; border-left-color: #00e5ff; background: #10232c; }
+    .overview-content { flex: 1; padding: 46px 42px; }
+    .overview-section { color: #00e5ff; font-size: 28px; letter-spacing: .045em; font-weight: 700; }
+    .overview-heading { margin-top: 20px; font-size: 38px; font-weight: 700; }
+    .overview-empty { margin-top: 30px; padding: 30px; min-height: 250px; border: 1px solid #222e42; border-radius: 10px; background: #141b27; }
+    .overview-empty strong { display: block; font-size: 31px; font-weight: 600; }
+    .overview-empty span { display: block; margin-top: 18px; color: #98a8c0; font-size: 28px; line-height: 1.25; }
+    .overview-cta { display: inline-block; margin-top: 23px; padding: 12px 18px; border-radius: 7px; color: #080b10; background: #00e5ff; font-size: 28px; font-weight: 700; }
+    .overview-stamp { position: absolute; left: 744px; top: 843px; color: #98a8c0; font-size: 28px; letter-spacing: .025em; }
+    .overview-note { position: absolute; left: 155px; top: 840px; width: 455px; color: #62728c; font-size: 28px; line-height: 1.25; }
+    .overview-rule { position: absolute; left: 155px; top: 790px; width: 455px; height: 3px; background: #00e5ff; transform-origin: left center; }
+  </style>
+  <div id="root" data-composition-id="overview" data-width="1920" data-height="1080">
+    <h1 id="overview-title" class="clip overview-title" data-start="0.08" data-duration="6.92">Проверки сети<br/>в одном окне</h1>
+    <p id="overview-copy" class="clip overview-copy" data-start="0.38" data-duration="6.62">Разделы для устройств, портов, аудитов и отчётов</p>
+    <div id="overview-frame" class="clip overview-frame" data-start="0" data-duration="7">
+      <div id="overview-frame-inner">
+        <div class="overview-toolbar">
+          <div class="overview-brand">◇ NETSENTINEL</div>
+          <div class="overview-version">v0.1 · АНАЛИЗ БЕЗОПАСНОСТИ СЕТИ</div>
+        </div>
+        <div class="overview-body">
+          <nav class="overview-nav">
+            <div class="overview-navtitle">РАЗДЕЛЫ</div>
+            <div id="overview-item-1" class="overview-item active">Обзор</div>
+            <div id="overview-item-2" class="overview-item">Поиск устройств</div>
+            <div id="overview-item-3" class="overview-item">Устройства</div>
+            <div id="overview-item-4" class="overview-item">Проверка портов</div>
+            <div id="overview-item-5" class="overview-item">Аудит роутера</div>
+            <div id="overview-item-6" class="overview-item">Безопасность ПК</div>
+            <div id="overview-item-7" class="overview-item">Уязвимости</div>
+            <div id="overview-item-8" class="overview-item">Мониторинг</div>
+            <div id="overview-item-9" class="overview-item">Отчёты</div>
+          </nav>
+          <main class="overview-content">
+            <div class="overview-section">ОБЗОР БЕЗОПАСНОСТИ</div>
+            <div class="overview-heading">Состояние сети и компьютера</div>
+            <div id="overview-empty" class="overview-empty">
+              <strong>Результаты появятся после проверки</strong>
+              <span>Эта панель — демонстрация структуры интерфейса. Данные сети не загружались.</span>
+              <div id="overview-cta" class="overview-cta">Запустить полный аудит</div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </div>
+    <div id="overview-stamp" class="clip overview-stamp" data-start="0.18" data-duration="6.82">ДЕМО-ВИЗУАЛИЗАЦИЯ ПО ИСХОДНИКАМ · НЕ СКРИНШОТ</div>
+    <div id="overview-rule" class="clip overview-rule" data-start="0" data-duration="7"></div>
+    <div id="overview-note" class="clip overview-note" data-start="0.8" data-duration="6.2">Локальный анализ. Без удалённого сканирования.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#overview-title", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.32, ease: "power2.out" }, 0);
+    tl.fromTo("#overview-copy", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.36, ease: "power2.out" }, 0.54);
+    tl.fromTo("#overview-frame-inner", { opacity: 0, x: 18 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo(".overview-item", { opacity: 0, x: 18 }, { opacity: 1, x: 0, duration: 0.18, stagger: 0.035, ease: "power1.out" }, 0.2);
+    tl.fromTo("#overview-empty", { opacity: 0 }, { opacity: 1, duration: 0.28, ease: "power1.out" }, 1.16);
+    tl.fromTo("#overview-cta", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.24, ease: "power2.out" }, 2.72);
+    tl.fromTo("#overview-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.38, ease: "power2.out" }, 4.75);
+    tl.fromTo("#overview-stamp", { opacity: 0 }, { opacity: 1, duration: 0.24, ease: "power1.out" }, 0.75);
+    tl.fromTo("#overview-note", { opacity: 0, x: -15 }, { opacity: 1, x: 0, duration: 0.28, ease: "power2.out" }, 1.35);
+    window.__timelines["overview"] = tl;
+  </script>
+</template>

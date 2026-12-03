@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #080b10; color: #ebf2fc; font-family: "Segoe UI", Inter, Arial, sans-serif; }
+    .monitor-kicker { position: absolute; left: 150px; top: 178px; color: #00e5ff; font-size: 29px; letter-spacing: .04em; font-weight: 650; }
+    .monitor-title { position: absolute; left: 145px; top: 250px; width: 740px; font-size: 83px; line-height: 1.08; letter-spacing: -.04em; }
+    .monitor-copy { position: absolute; left: 155px; top: 465px; width: 690px; color: #98a8c0; font-size: 37px; line-height: 1.28; }
+    .monitor-rule { position: absolute; left: 185px; top: 710px; width: 1480px; height: 3px; background: #222e42; transform-origin: left center; }
+    .monitor-event { position: absolute; top: 640px; width: 450px; padding-top: 42px; }
+    .monitor-event.one { left: 175px; }
+    .monitor-event.two { left: 735px; }
+    .monitor-event.three { left: 1295px; }
+    .monitor-dot { position: absolute; top: 55px; left: 0; width: 24px; height: 24px; border: 4px solid #00e5ff; border-radius: 50%; background: #080b10; }
+    .monitor-event-title { padding-left: 46px; font-size: 31px; font-weight: 650; }
+    .monitor-event-sub { padding: 10px 0 0 46px; color: #98a8c0; font-size: 28px; }
+    .monitor-note { position: absolute; left: 155px; top: 850px; color: #ffb300; font-size: 28px; }
+  </style>
+  <div id="root" data-composition-id="monitor" data-width="1920" data-height="1080">
+    <div id="monitor-kicker" class="clip monitor-kicker" data-start="0" data-duration="4">ПОВТОРНЫЕ ЛОКАЛЬНЫЕ ПРОВЕРКИ</div>
+    <h1 id="monitor-title" class="clip monitor-title" data-start="0.08" data-duration="3.92">Мониторинг<br/>изменений</h1>
+    <p id="monitor-copy" class="clip monitor-copy" data-start="0.42" data-duration="3.58">Новые устройства, новые порты, пропавшие узлы</p>
+    <div id="monitor-rule" class="clip monitor-rule" data-start="0.25" data-duration="3.75"></div>
+    <div id="monitor-event-1" class="clip monitor-event one" data-start="0.4" data-duration="3.6"><div class="monitor-dot"></div><div class="monitor-event-title">Устройство появилось</div><div class="monitor-event-sub">Пример типа события</div></div>
+    <div id="monitor-event-2" class="clip monitor-event two" data-start="0.4" data-duration="3.6"><div class="monitor-dot"></div><div class="monitor-event-title">Изменился порт</div><div class="monitor-event-sub">Пример типа события</div></div>
+    <div id="monitor-event-3" class="clip monitor-event three" data-start="0.4" data-duration="3.6"><div class="monitor-dot"></div><div class="monitor-event-title">Нет ответа от узла</div><div class="monitor-event-sub">Пример типа события</div></div>
+    <div id="monitor-note" class="clip monitor-note" data-start="0.65" data-duration="3.35">ТИПЫ СОБЫТИЙ · НЕ ФАКТИЧЕСКИЕ НАБЛЮДЕНИЯ</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#monitor-title", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.32, ease: "power2.out" }, 0);
+    tl.fromTo("#monitor-copy", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.25, ease: "power2.out" }, 0.3);
+    tl.fromTo("#monitor-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.out" }, 0.2);
+    tl.fromTo(".monitor-event", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.2, stagger: 0.15, ease: "power2.out" }, 0.42);
+    tl.fromTo("#monitor-note", { opacity: 0 }, { opacity: 1, duration: 0.24, ease: "power1.out" }, 0.95);
+    window.__timelines["monitor"] = tl;
+  </script>
+</template>

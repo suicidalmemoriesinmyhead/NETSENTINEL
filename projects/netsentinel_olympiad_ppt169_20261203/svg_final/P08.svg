@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#080B10" />
+  <g id="header" data-pptx-bounds="70 48 1140 140">
+    <text x="74" y="77" font-size="16" fill="#00E5FF">ПРИМЕР ИСПОЛЬЗОВАНИЯ</text>
+    <text x="70" y="136" font-size="44" font-weight="700" fill="#EBF2FC">Увидеть признак — значит задать вопрос</text>
+    <text x="74" y="174" font-size="22" fill="#98A8C0">Пользователь читает, что проверено, и не делает лишних выводов.</text>
+  </g>
+  <g id="demo-banner" data-pptx-bounds="70 196 1140 40">
+    <rect x="70" y="196" width="1140" height="40" fill="#10202A" stroke="#00E5FF" stroke-width="2" />
+    <text x="90" y="223" font-size="16" font-weight="700" fill="#00E5FF">ДЕМОНСТРАЦИОННЫЙ ПРИМЕР • НЕ РЕЗУЛЬТАТ РЕАЛЬНОГО СКАНИРОВАНИЯ</text>
+  </g>
+  <g id="sample-result" data-pptx-bounds="70 262 510 290">
+    <rect x="70" y="262" width="510" height="290" fill="#0F141D" stroke="#2979FF" stroke-width="2" />
+    <text x="106" y="307" font-size="16" fill="#98A8C0">СПИСОК УСТРОЙСТВ</text>
+    <rect x="102" y="328" width="446" height="185" fill="#080B10" stroke="#222E42" stroke-width="2" />
+    <rect x="126" y="358" width="54" height="50" fill="none" stroke="#00E5FF" stroke-width="3" />
+    <line x1="120" y1="414" x2="186" y2="414" stroke="#2979FF" stroke-width="3" />
+    <text x="205" y="372" font-size="22" font-weight="700" fill="#EBF2FC">Устройство A</text>
+    <text x="205" y="402" font-size="18" fill="#98A8C0">тип не определён</text>
+    <line x1="126" y1="442" x2="520" y2="442" stroke="#222E42" stroke-width="2" />
+    <text x="126" y="479" font-size="20" fill="#00E5FF">TCP 443</text>
+    <text x="260" y="479" font-size="20" fill="#EBF2FC">порт доступен</text>
+  </g>
+  <g id="interpretation" data-pptx-bounds="620 262 590 290">
+    <rect x="620" y="262" width="590" height="290" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <text x="658" y="307" font-size="16" fill="#00E5FF">КАК ЭТО ПОНЯТЬ</text>
+    <text x="658" y="358" font-size="22" font-weight="700" fill="#EBF2FC">Что видно</text>
+    <text x="658" y="390" font-size="18" fill="#EBF2FC">Устройство отвечает; TCP-порт 443 доступен.</text>
+    <line x1="658" y1="410" x2="1170" y2="410" stroke="#222E42" stroke-width="2" />
+    <text x="658" y="450" font-size="22" font-weight="700" fill="#EBF2FC">Чего это не доказывает</text>
+    <text font-size="18" fill="#98A8C0" x="658" y="482">Не показывает владельца и не доказывает</text><text font-size="18" fill="#98A8C0" x="658" y="509">уязвимость. Сначала уточните, что это за устройство.</text></g>
+  <g id="demo-note" data-pptx-bounds="70 572 1140 42">
+    <text x="74" y="602" font-size="18" fill="#98A8C0">Так приложение помогает сформулировать следующий вопрос вместо поспешного вывода.</text>
+  </g>
+  <g id="footer" data-pptx-bounds="64 646 1152 48">
+    <line x1="64" y1="652" x2="1216" y2="652" stroke="#222E42" stroke-width="1" />
+    <text x="68" y="684" font-size="16" fill="#98A8C0">NETSENTINEL</text>
+    <text x="1192" y="684" text-anchor="end" font-size="16" fill="#98A8C0">08 / 09</text>
+  </g>
+</svg>

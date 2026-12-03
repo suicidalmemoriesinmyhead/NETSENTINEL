@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #080b10; color: #ebf2fc; font-family: "Segoe UI", Inter, Arial, sans-serif; }
+    .discovery-kicker { position: absolute; left: 150px; top: 190px; color: #00e5ff; font-size: 29px; letter-spacing: .04em; font-weight: 650; }
+    .discovery-title { position: absolute; left: 145px; top: 265px; width: 620px; font-size: 86px; line-height: 1.06; letter-spacing: -.04em; }
+    .discovery-copy { position: absolute; left: 155px; top: 485px; width: 570px; color: #98a8c0; font-size: 37px; line-height: 1.3; }
+    .discovery-caveat { position: absolute; left: 155px; top: 770px; width: 610px; color: #ffb300; font-size: 29px; line-height: 1.25; }
+    .discovery-map { position: absolute; left: 820px; top: 160px; width: 930px; height: 730px; border: 1px solid #222e42; border-radius: 12px; background: #0f141d; }
+    .discovery-label { font: 27px "Segoe UI", Arial, sans-serif; fill: #ebf2fc; }
+    .discovery-note { position: absolute; left: 890px; top: 840px; color: #98a8c0; font-size: 28px; }
+  </style>
+  <div id="root" data-composition-id="discovery" data-width="1920" data-height="1080">
+    <div id="discovery-kicker" class="clip discovery-kicker" data-start="0" data-duration="6">ПОИСК УСТРОЙСТВ</div>
+    <h1 id="discovery-title" class="clip discovery-title" data-start="0.08" data-duration="5.92">Сначала —<br/>карта узлов</h1>
+    <p id="discovery-copy" class="clip discovery-copy" data-start="0.45" data-duration="5.55">Поиск откликов в выбранной локальной подсети</p>
+    <p id="discovery-caveat" class="clip discovery-caveat" data-start="0.8" data-duration="5.2">Тип устройства — ориентир по косвенным признакам</p>
+    <svg id="discovery-map" class="clip discovery-map" data-start="0" data-duration="6" viewBox="0 0 930 730" data-layout-allow-overlap="true" data-layout-ignore="true" aria-hidden="true">
+      <g stroke="#222e42" stroke-width="1">
+        <path d="M40 40V690M120 40V690M200 40V690M280 40V690M360 40V690M440 40V690M520 40V690M600 40V690M680 40V690M760 40V690M840 40V690"/>
+        <path d="M30 90H900M30 170H900M30 250H900M30 330H900M30 410H900M30 490H900M30 570H900M30 650H900"/>
+      </g>
+      <g id="discovery-lines" fill="none" stroke="#2979ff" stroke-width="3">
+        <path d="M465 360L220 180"/>
+        <path d="M465 360L705 160"/>
+        <path d="M465 360L730 560"/>
+        <path d="M465 360L230 575"/>
+      </g>
+      <g id="discovery-nodes">
+        <circle cx="465" cy="360" r="50" fill="#141b27" stroke="#00e5ff" stroke-width="4"/>
+        <circle cx="220" cy="180" r="33" fill="#141b27" stroke="#2979ff" stroke-width="3"/>
+        <circle cx="705" cy="160" r="33" fill="#141b27" stroke="#2979ff" stroke-width="3"/>
+        <circle cx="730" cy="560" r="33" fill="#141b27" stroke="#2979ff" stroke-width="3"/>
+        <circle cx="230" cy="575" r="33" fill="#141b27" stroke="#00e676" stroke-width="3"/>
+        <path d="M449 348h32v24h-32z" fill="none" stroke="#00e5ff" stroke-width="3"/>
+        <circle cx="220" cy="180" r="7" fill="#2979ff"/>
+        <circle cx="705" cy="160" r="7" fill="#2979ff"/>
+        <circle cx="730" cy="560" r="7" fill="#2979ff"/>
+        <circle cx="230" cy="575" r="7" fill="#00e676"/>
+      </g>
+      <g class="discovery-label">
+        <text x="404" y="445">Шлюз · демо</text>
+        <text x="165" y="132">Узел А</text>
+        <text x="650" y="112">Узел Б</text>
+        <text x="675" y="625">Узел В</text>
+        <text x="174" y="644">Узел Г</text>
+      </g>
+      <circle id="discovery-packet" cx="465" cy="360" r="8" fill="#00e5ff"/>
+      <circle id="discovery-packet-2" cx="465" cy="360" r="7" fill="#00e5ff"/>
+    </svg>
+    <div id="discovery-note" class="clip discovery-note" data-start="0.35" data-duration="5.65">УСЛОВНАЯ СХЕМА · НЕ РЕЗУЛЬТАТ СКАНА</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#discovery-title", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.32, ease: "power2.out" }, 0);
+    tl.fromTo("#discovery-copy, #discovery-caveat", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.24, stagger: 0.14, ease: "power2.out" }, 0.36);
+    tl.fromTo("#discovery-lines path", { strokeDasharray: 420, strokeDashoffset: 420 }, { strokeDashoffset: 0, duration: 0.42, stagger: 0.09, ease: "power2.out" }, 0.02);
+    tl.fromTo("#discovery-nodes circle", { scale: 0.45, opacity: 0, transformOrigin: "center center" }, { scale: 1, opacity: 1, duration: 0.24, stagger: 0.08, ease: "back.out(1.4)" }, 0.16);
+    tl.fromTo("#discovery-packet", { x: 0, y: 0 }, { x: 240, y: -200, duration: 0.85, ease: "power1.inOut" }, 1.25);
+    tl.fromTo("#discovery-packet-2", { x: 0, y: 0 }, { x: -235, y: 215, duration: 0.8, ease: "power1.inOut" }, 2.75);
+    tl.fromTo("#discovery-note", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power1.out" }, 0.68);
+    window.__timelines["discovery"] = tl;
+  </script>
+</template>

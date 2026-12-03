@@ -1,0 +1,26 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #080b10; color: #ebf2fc; font-family: "Segoe UI", Inter, Arial, sans-serif; }
+    .outro-line { position: absolute; left: 310px; top: 590px; width: 1300px; height: 2px; background: #222e42; transform-origin: center; }
+    .outro-mark { position: absolute; left: 867px; top: 245px; width: 186px; height: 186px; }
+    .outro-brand { position: absolute; left: 0; right: 0; top: 470px; text-align: center; font-size: 88px; line-height: 1; letter-spacing: .07em; font-weight: 700; color: #00e5ff; }
+    .outro-closing { position: absolute; left: 240px; right: 240px; top: 630px; text-align: center; color: #ebf2fc; font-size: 58px; line-height: 1.18; font-weight: 600; }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1920" data-height="1080" data-composition-variables='[{"id":"brand","type":"string","label":"Название","default":"NETSENTINEL"},{"id":"closing","type":"string","label":"Финальная фраза","default":"Понимай свою сеть. Проверяй осознанно"}]'>
+    <div id="outro-line" class="clip outro-line" data-start="0.25" data-duration="4.75"></div>
+    <svg id="outro-mark" class="clip outro-mark" data-start="0" data-duration="5" viewBox="0 0 186 186" data-layout-ignore="true" aria-hidden="true">
+      <path d="M93 8L178 93L93 178L8 93Z" fill="#141b27" stroke="#00e5ff" stroke-width="5"/>
+      <path d="M93 49L137 93L93 137L49 93Z" fill="none" stroke="#2979ff" stroke-width="3"/>
+    </svg>
+    <div id="outro-brand" class="clip outro-brand" data-start="0.1" data-duration="4.9" data-var-text="brand">NETSENTINEL</div>
+    <div id="outro-closing" class="clip outro-closing" data-start="0.45" data-duration="4.55" data-var-text="closing">Понимай свою сеть. Проверяй осознанно</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#outro-mark", { scale: 0.82, opacity: 0, rotation: -12, transformOrigin: "center center" }, { scale: 1, opacity: 1, rotation: 0, duration: 0.58, ease: "power3.out" }, 0.08);
+    tl.fromTo("#outro-line", { scaleX: 0 }, { scaleX: 1, duration: 0.38, ease: "power2.out" }, 0.62);
+    tl.fromTo("#outro-brand", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0 0 0)", duration: 0.5, ease: "power2.out" }, 0.85);
+    tl.fromTo("#outro-closing", { opacity: 0, y: 15 }, { opacity: 1, y: 0, duration: 0.42, ease: "power2.out" }, 1.45);
+    window.__timelines["outro"] = tl;
+  </script>
+</template>

@@ -1,0 +1,62 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #080b10; color: #ebf2fc; font-family: "Segoe UI", Inter, Arial, sans-serif; }
+    .hook-kicker { position: absolute; left: 160px; top: 210px; color: #00e5ff; font-size: 30px; letter-spacing: .04em; font-weight: 650; }
+    .hook-title { position: absolute; left: 150px; top: 295px; width: 790px; font-size: 100px; line-height: 1.08; letter-spacing: -.04em; font-weight: 700; }
+    .hook-title span { display: block; }
+    .hook-sub { position: absolute; left: 160px; top: 570px; width: 730px; color: #98a8c0; font-size: 39px; line-height: 1.25; }
+    .hook-map { position: absolute; left: 975px; top: 170px; width: 815px; height: 700px; }
+    .hook-caption { position: absolute; left: 1100px; top: 840px; color: #98a8c0; font-size: 29px; letter-spacing: .035em; }
+    .hook-label { font: 28px "Segoe UI", Arial, sans-serif; fill: #ebf2fc; }
+    .hook-small { font: 23px "Segoe UI", Arial, sans-serif; fill: #98a8c0; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <div id="hook-kicker" class="clip hook-kicker" data-start="0" data-duration="5">ЛОКАЛЬНАЯ СЕТЬ</div>
+    <h1 id="hook-title" class="clip hook-title" data-start="0.12" data-duration="4.88"><span>Что происходит</span><span>в твоей сети?</span></h1>
+    <p id="hook-sub" class="clip hook-sub" data-start="0.55" data-duration="4.45">Устройства, порты и настройки — в одном обзоре</p>
+    <svg id="hook-map" class="clip hook-map" data-start="0" data-duration="5" viewBox="0 0 815 700" data-layout-ignore="true" aria-hidden="true">
+      <g stroke="#222e42" stroke-width="1">
+        <path d="M25 35V665M105 35V665M185 35V665M265 35V665M345 35V665M425 35V665M505 35V665M585 35V665M665 35V665M745 35V665"/>
+        <path d="M20 75H795M20 155H795M20 235H795M20 315H795M20 395H795M20 475H795M20 555H795M20 635H795"/>
+      </g>
+      <g id="hook-edges" fill="none" stroke="#2979ff" stroke-width="3">
+        <path d="M360 350L150 155"/>
+        <path d="M360 350L615 145"/>
+        <path d="M360 350L640 525"/>
+        <path d="M360 350L145 555"/>
+      </g>
+      <g id="hook-nodes">
+        <circle cx="360" cy="350" r="48" fill="#141b27" stroke="#00e5ff" stroke-width="4"/>
+        <circle cx="150" cy="155" r="31" fill="#141b27" stroke="#2979ff" stroke-width="3"/>
+        <circle cx="615" cy="145" r="31" fill="#141b27" stroke="#2979ff" stroke-width="3"/>
+        <circle cx="640" cy="525" r="31" fill="#141b27" stroke="#2979ff" stroke-width="3"/>
+        <circle cx="145" cy="555" r="31" fill="#141b27" stroke="#2979ff" stroke-width="3"/>
+        <rect x="343" y="338" width="34" height="24" rx="3" fill="none" stroke="#00e5ff" stroke-width="3"/>
+        <circle cx="150" cy="155" r="8" fill="#2979ff"/>
+        <circle cx="615" cy="145" r="8" fill="#2979ff"/>
+        <circle cx="640" cy="525" r="8" fill="#2979ff"/>
+        <circle cx="145" cy="555" r="8" fill="#2979ff"/>
+      </g>
+      <circle id="hook-packet" cx="360" cy="350" r="8" fill="#00e5ff"/>
+      <circle id="hook-focus" cx="640" cy="525" r="48" fill="none" stroke="#00e5ff" stroke-width="2" opacity="0"/>
+      <g class="hook-label">
+        <text x="298" y="430">Шлюз</text>
+        <text x="91" y="112">Узел А</text>
+        <text x="558" y="102">Узел Б</text>
+        <text x="585" y="586">Узел В</text>
+        <text x="90" y="616">Узел Г</text>
+      </g>
+    </svg>
+    <div id="hook-caption" class="clip hook-caption" data-start="0.25" data-duration="4.75">ДЕМО-СХЕМА · НЕ РЕЗУЛЬТАТ СКАНИРОВАНИЯ</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hook-title", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.38, ease: "power3.out" }, 0);
+    tl.fromTo("#hook-sub", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.38, ease: "power2.out" }, 0.72);
+    tl.fromTo("#hook-edges path", { strokeDasharray: 500, strokeDashoffset: 500 }, { strokeDashoffset: 0, duration: 0.72, stagger: 0.12, ease: "power2.out" }, 0.18);
+    tl.fromTo("#hook-nodes circle, #hook-nodes rect", { scale: 0.35, opacity: 0, transformOrigin: "center center" }, { scale: 1, opacity: 1, duration: 0.32, stagger: 0.055, ease: "back.out(1.5)" }, 0.72);
+    tl.fromTo("#hook-packet", { x: 0, y: 0 }, { x: 254, y: -205, duration: 0.9, ease: "power1.inOut" }, 1.4);
+    tl.fromTo("#hook-focus", { scale: 0.45, opacity: 0, transformOrigin: "center center" }, { scale: 1, opacity: 1, duration: 0.32, ease: "power2.out" }, 3.05);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

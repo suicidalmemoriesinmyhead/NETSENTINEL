@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="cover" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#080B10" />
+  <g id="cover-copy" data-pptx-bounds="76 105 660 465">
+    <text x="80" y="151" font-size="16" fill="#00E5FF">ПРОЕКТ ПО ЦИФРОВОЙ БЕЗОПАСНОСТИ</text>
+    <text x="76" y="275" font-size="72" font-weight="700" fill="#EBF2FC">NETSENTINEL</text>
+    <text font-size="28" fill="#00E5FF" x="80" y="344">Проверь, что подключено</text><text font-size="28" fill="#00E5FF" x="80" y="384">к твоей локальной сети</text><line x1="80" y1="425" x2="440" y2="425" stroke="#222E42" stroke-width="2" />
+    <text font-size="22" fill="#98A8C0" x="80" y="470">Основные сведения о домашней сети</text><text font-size="22" fill="#98A8C0" x="80" y="501">в одном понятном окне</text></g>
+  <g id="router-illustration" data-pptx-bounds="805 155 400 400">
+    <rect x="894" y="278" width="224" height="135" fill="#0F141D" stroke="#2979FF" stroke-width="3" />
+    <line x1="926" y1="278" x2="910" y2="220" stroke="#00E5FF" stroke-width="5" />
+    <line x1="1086" y1="278" x2="1102" y2="220" stroke="#00E5FF" stroke-width="5" />
+    <line x1="911" y1="220" x2="910" y2="194" stroke="#00E5FF" stroke-width="5" />
+    <line x1="1102" y1="220" x2="1103" y2="194" stroke="#00E5FF" stroke-width="5" />
+    <circle cx="930" cy="372" r="8" fill="#00E5FF" />
+    <circle cx="960" cy="372" r="8" fill="#2979FF" />
+    <circle cx="990" cy="372" r="8" fill="#2979FF" />
+    <line x1="860" y1="457" x2="1152" y2="457" stroke="#222E42" stroke-width="2" />
+    <text x="930" y="497" font-size="20" fill="#EBF2FC">РОУТЕР</text>
+    <text x="840" y="543" font-size="16" fill="#98A8C0">центр домашнего подключения</text>
+  </g>
+  <g id="cover-footer" data-pptx-bounds="76 646 1130 48">
+    <line x1="76" y1="652" x2="1204" y2="652" stroke="#222E42" stroke-width="1" />
+    <text x="80" y="684" font-size="16" fill="#98A8C0">NETSENTINEL</text>
+    <text x="1180" y="684" text-anchor="end" font-size="16" fill="#98A8C0">01 / 09</text>
+  </g>
+</svg>

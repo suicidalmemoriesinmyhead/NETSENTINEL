@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#080B10" />
+  <g id="header" data-pptx-bounds="70 48 1140 140">
+    <text x="74" y="77" font-size="16" fill="#00E5FF">ИЗ ЧЕГО СДЕЛАНО</text>
+    <text x="70" y="136" font-size="44" font-weight="700" fill="#EBF2FC">Каждая технология отвечает за свою часть</text>
+    <text x="74" y="174" font-size="22" fill="#98A8C0">Схема упрощённая: она показывает роли компонентов, а не все детали.</text>
+  </g>
+  <g id="rust-core" data-pptx-bounds="436 204 408 104">
+    <rect x="436" y="204" width="408" height="104" fill="#0F141D" stroke="#00E5FF" stroke-width="3" />
+    <text x="640" y="246" text-anchor="middle" font-size="28" font-weight="700" fill="#00E5FF">Rust — основная логика</text>
+    <text x="640" y="279" text-anchor="middle" font-size="18" fill="#EBF2FC">собирает приложение в единое целое</text>
+  </g>
+  <g id="architecture-connectors" data-pptx-bounds="170 308 940 56" stroke="#2979FF" stroke-width="3">
+    <line x1="640" y1="308" x2="640" y2="334" />
+    <line x1="305" y1="334" x2="975" y2="334" />
+    <line x1="305" y1="334" x2="305" y2="364" />
+    <line x1="528" y1="334" x2="528" y2="364" />
+    <line x1="752" y1="334" x2="752" y2="364" />
+    <line x1="975" y1="334" x2="975" y2="364" />
+  </g>
+  <g id="stack-cards" data-pptx-bounds="70 364 1140 240">
+    <rect x="70" y="364" width="250" height="240" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <rect x="355" y="364" width="250" height="240" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <rect x="640" y="364" width="250" height="240" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <rect x="925" y="364" width="285" height="240" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <text x="92" y="408" font-size="22" font-weight="700" fill="#00E5FF">egui / eframe</text>
+    <text font-size="17" fill="#EBF2FC" x="92" y="447">Создают окно и элементы;</text><text font-size="17" fill="#EBF2FC" x="92" y="473">так интерфейс остаётся</text><text font-size="17" fill="#EBF2FC" x="92" y="499">в приложении на Rust.</text><text x="377" y="408" font-size="22" font-weight="700" fill="#00E5FF">pnet</text>
+    <text font-size="17" fill="#EBF2FC" x="377" y="447">Отправляет локальные ARP-</text><text font-size="17" fill="#EBF2FC" x="377" y="473">запросы, нужные для поиска</text><text font-size="17" fill="#EBF2FC" x="377" y="499">устройств в сети.</text><text x="662" y="408" font-size="22" font-weight="700" fill="#00E5FF">Tokio</text>
+    <text font-size="17" fill="#EBF2FC" x="662" y="447">Запускает проверки</text><text font-size="17" fill="#EBF2FC" x="662" y="473">в фоне, чтобы экран</text><text font-size="17" fill="#EBF2FC" x="662" y="499">оставался отзывчивым.</text><text x="947" y="408" font-size="22" font-weight="700" fill="#00E5FF">SQLite</text>
+    <text font-size="17" fill="#EBF2FC" x="947" y="447">Хранит историю проверок</text><text font-size="17" fill="#EBF2FC" x="947" y="473">локально, без отдельного</text><text font-size="17" fill="#EBF2FC" x="947" y="499">сервера базы данных.</text></g>
+  <g id="footer" data-pptx-bounds="64 646 1152 48">
+    <line x1="64" y1="652" x2="1216" y2="652" stroke="#222E42" stroke-width="1" />
+    <text x="68" y="684" font-size="16" fill="#98A8C0">NETSENTINEL</text>
+    <text x="1192" y="684" text-anchor="end" font-size="16" fill="#98A8C0">07 / 09</text>
+  </g>
+</svg>

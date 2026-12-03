@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="ending" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#080B10" />
+  <g id="header" data-pptx-bounds="70 48 1140 140">
+    <text x="74" y="77" font-size="16" fill="#00E5FF">ИТОГ И РАЗВИТИЕ</text>
+    <text x="70" y="136" font-size="44" font-weight="700" fill="#EBF2FC">Итог: польза, ограничения и развитие</text>
+    <text x="74" y="174" font-size="22" fill="#98A8C0">Приложение помогает понять, что видно, и где нужны уточнения.</text>
+  </g>
+  <g id="summary-cards" data-pptx-bounds="70 216 1140 300">
+    <rect x="70" y="216" width="350" height="300" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <rect x="465" y="216" width="350" height="300" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <rect x="860" y="216" width="350" height="300" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <text x="98" y="263" font-size="22" font-weight="700" fill="#00E5FF">Польза</text>
+    <text font-size="18" fill="#EBF2FC" x="98" y="307">Сведения о своей сети</text><text font-size="18" fill="#EBF2FC" x="98" y="335">собраны в одном окне.</text><text font-size="18" fill="#98A8C0" x="98" y="383">Так проще заметить,</text><text font-size="18" fill="#98A8C0" x="98" y="411">что стоит перепроверить.</text><text x="493" y="263" font-size="22" font-weight="700" fill="#00E5FF">Ограничения</text>
+    <text font-size="17" fill="#EBF2FC" x="493" y="307">Тип устройства может быть</text><text font-size="17" fill="#EBF2FC" x="493" y="333">определён приблизительно.</text><text font-size="17" fill="#EBF2FC" x="493" y="371">Часть сведений Windows зависит</text><text font-size="17" fill="#EBF2FC" x="493" y="397">от прав пользователя.</text><text font-size="17" fill="#98A8C0" x="493" y="435">Открытый порт не доказывает</text><text font-size="17" fill="#98A8C0" x="493" y="461">уязвимость.</text><text x="888" y="263" font-size="22" font-weight="700" fill="#00E5FF">Следующие шаги</text>
+    <text x="888" y="307" font-size="18" fill="#EBF2FC">• Улучшать простые пояснения</text>
+    <text x="888" y="345" font-size="18" fill="#EBF2FC">• Расширять набор проверок</text>
+    <text x="888" y="383" font-size="18" fill="#EBF2FC">• Делать историю изменений</text>
+    <text x="908" y="410" font-size="18" fill="#EBF2FC">удобнее для сравнения</text>
+  </g>
+  <g id="closing-line" data-pptx-bounds="70 543 1140 95">
+    <line x1="70" y1="543" x2="1210" y2="543" stroke="#00E5FF" stroke-width="2" />
+    <text font-size="26" fill="#EBF2FC" font-weight="700" x="74" y="585">NETSENTINEL помогает лучше понимать свою сеть,</text><text font-size="26" fill="#EBF2FC" font-weight="700" x="74" y="620">но не заменяет полную защиту или профессиональный аудит.</text></g>
+  <g id="footer" data-pptx-bounds="64 646 1152 48">
+    <line x1="64" y1="652" x2="1216" y2="652" stroke="#222E42" stroke-width="1" />
+    <text x="68" y="684" font-size="16" fill="#98A8C0">NETSENTINEL</text>
+    <text x="1192" y="684" text-anchor="end" font-size="16" fill="#98A8C0">09 / 09</text>
+  </g>
+</svg>

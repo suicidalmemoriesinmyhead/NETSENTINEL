@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#080B10" />
+  <g id="header" data-pptx-bounds="70 48 1140 140">
+    <text x="74" y="77" font-size="16" fill="#00E5FF">В ЧЁМ ПРОБЛЕМА</text>
+    <text x="70" y="136" font-size="44" font-weight="700" fill="#EBF2FC">Информация есть. Ясности может не быть.</text>
+    <text x="74" y="174" font-size="22" fill="#98A8C0">Разные сведения обычно приходится искать в разных местах.</text>
+  </g>
+  <g id="settings-sources" data-pptx-bounds="70 220 475 354">
+    <rect x="70" y="220" width="475" height="96" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <rect x="70" y="340" width="475" height="96" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <rect x="70" y="460" width="475" height="96" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <circle cx="115" cy="268" r="18" fill="none" stroke="#00E5FF" stroke-width="3" />
+    <circle cx="115" cy="388" r="18" fill="none" stroke="#2979FF" stroke-width="3" />
+    <circle cx="115" cy="508" r="18" fill="none" stroke="#00E5FF" stroke-width="3" />
+    <line x1="105" y1="268" x2="125" y2="268" stroke="#00E5FF" stroke-width="3" />
+    <line x1="115" y1="258" x2="115" y2="278" stroke="#00E5FF" stroke-width="3" />
+    <line x1="105" y1="388" x2="125" y2="388" stroke="#2979FF" stroke-width="3" />
+    <line x1="115" y1="378" x2="115" y2="398" stroke="#2979FF" stroke-width="3" />
+    <line x1="105" y1="508" x2="125" y2="508" stroke="#00E5FF" stroke-width="3" />
+    <line x1="115" y1="498" x2="115" y2="518" stroke="#00E5FF" stroke-width="3" />
+    <text x="158" y="276" font-size="22" fill="#EBF2FC">Список подключений Wi-Fi</text>
+    <text x="158" y="396" font-size="22" fill="#EBF2FC">Настройки роутера</text>
+    <text x="158" y="516" font-size="22" fill="#EBF2FC">Параметры компьютера</text>
+  </g>
+  <g id="meaning-card" data-pptx-bounds="600 220 608 354">
+    <rect x="600" y="220" width="608" height="336" fill="#0F141D" stroke="#2979FF" stroke-width="2" />
+    <text x="636" y="267" font-size="16" fill="#00E5FF">ТЕХНИЧЕСКИЙ ТЕРМИН</text>
+    <text x="636" y="323" font-size="32" font-weight="700" fill="#EBF2FC">«Открытый порт»</text>
+    <line x1="636" y1="348" x2="1167" y2="348" stroke="#222E42" stroke-width="2" />
+    <text font-size="22" fill="#EBF2FC" x="636" y="393">Это признак, что служба отвечает</text><text font-size="22" fill="#EBF2FC" x="636" y="425">на сетевой запрос.</text><text font-size="20" fill="#98A8C0" x="636" y="484">Сам по себе он не доказывает</text><text font-size="20" fill="#98A8C0" x="636" y="514">наличие уязвимости.</text></g>
+  <g id="footer" data-pptx-bounds="64 646 1152 48">
+    <line x1="64" y1="652" x2="1216" y2="652" stroke="#222E42" stroke-width="1" />
+    <text x="68" y="684" font-size="16" fill="#98A8C0">NETSENTINEL</text>
+    <text x="1192" y="684" text-anchor="end" font-size="16" fill="#98A8C0">03 / 09</text>
+  </g>
+</svg>

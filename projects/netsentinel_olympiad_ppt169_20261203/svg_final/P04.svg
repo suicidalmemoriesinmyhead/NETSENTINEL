@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#080B10" />
+  <g id="header" data-pptx-bounds="70 48 1140 140">
+    <text x="74" y="77" font-size="16" fill="#00E5FF">ЦЕЛЬ ПРОЕКТА</text>
+    <text x="70" y="136" font-size="44" font-weight="700" fill="#EBF2FC">Базовую проверку можно объяснить проще</text>
+    <text x="74" y="174" font-size="22" fill="#98A8C0">NETSENTINEL собирает основные сведения в одном настольном приложении.</text>
+  </g>
+  <g id="goal-panel" data-pptx-bounds="70 228 1140 338">
+    <rect x="70" y="228" width="1140" height="338" fill="#0F141D" stroke="#222E42" stroke-width="2" />
+    <line x1="640" y1="262" x2="640" y2="532" stroke="#222E42" stroke-width="2" />
+    <text x="116" y="283" font-size="16" fill="#00E5FF">ДЛЯ КОГО</text>
+    <text font-size="28" fill="#EBF2FC" font-weight="700" x="116" y="342">Для владельца</text><text font-size="28" fill="#EBF2FC" font-weight="700" x="116" y="381">домашнего ПК</text><text font-size="28" fill="#EBF2FC" font-weight="700" x="116" y="420">на Windows</text><text font-size="20" fill="#98A8C0" x="116" y="485">без необходимости знать сетевые</text><text font-size="20" fill="#98A8C0" x="116" y="514">термины заранее</text><text x="694" y="283" font-size="16" fill="#00E5FF">КАКУЮ ЗАДАЧУ РЕШАЕТ</text>
+    <text font-size="26" fill="#EBF2FC" font-weight="700" x="694" y="342">Показать, какие устройства</text><text font-size="26" fill="#EBF2FC" font-weight="700" x="694" y="379">видны в локальной сети</text><text font-size="20" fill="#98A8C0" x="694" y="439">и какие сведения о компьютере</text><text font-size="20" fill="#98A8C0" x="694" y="468">и маршрутизаторе удалось получить.</text><text x="694" y="514" font-size="16" fill="#98A8C0">Инструмент для своей сети и своего устройства.</text>
+  </g>
+  <g id="footer" data-pptx-bounds="64 646 1152 48">
+    <line x1="64" y1="652" x2="1216" y2="652" stroke="#222E42" stroke-width="1" />
+    <text x="68" y="684" font-size="16" fill="#98A8C0">NETSENTINEL</text>
+    <text x="1192" y="684" text-anchor="end" font-size="16" fill="#98A8C0">04 / 09</text>
+  </g>
+</svg>

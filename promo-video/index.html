@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru" data-composition-variables='[{"id":"brand","type":"string","label":"Название","default":"NETSENTINEL"},{"id":"closing","type":"string","label":"Финальная фраза","default":"Понимай свою сеть. Проверяй осознанно"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #080b10;
+        --surface: #0f141d;
+        --card: #141b27;
+        --card-alt: #192231;
+        --line: #222e42;
+        --cyan: #00e5ff;
+        --blue: #2979ff;
+        --green: #00e676;
+        --amber: #ffb300;
+        --orange: #ff6d00;
+        --red: #ff2a55;
+        --ink: #ebf2fc;
+        --muted: #98a8c0;
+        --quiet: #62728c;
+        --font: "Segoe UI", Inter, Arial, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html, body {
+        width: 1920px;
+        height: 1080px;
+        margin: 0;
+        overflow: hidden;
+        background: var(--ground);
+        color: var(--ink);
+        font-family: var(--font);
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="45"
+      data-width="1920"
+      data-height="1080"
+      data-track-kind="graphics"
+    >
+      <div id="hook" class="clip" data-composition-id="hook" data-composition-src="compositions/01-hook.html" data-start="0" data-duration="5" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="overview" class="clip" data-composition-id="overview" data-composition-src="compositions/02-overview.html" data-start="5" data-duration="7" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="discovery" class="clip" data-composition-id="discovery" data-composition-src="compositions/03-discovery.html" data-start="12" data-duration="6" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ports" class="clip" data-composition-id="ports" data-composition-src="compositions/04-ports.html" data-start="18" data-duration="5" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="router" class="clip" data-composition-id="router" data-composition-src="compositions/05-router.html" data-start="23" data-duration="5" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="pc" class="clip" data-composition-id="pc" data-composition-src="compositions/06-pc.html" data-start="28" data-duration="5" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="monitor" class="clip" data-composition-id="monitor" data-composition-src="compositions/07-monitor.html" data-start="33" data-duration="4" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="reports" class="clip" data-composition-id="reports" data-composition-src="compositions/08-reports.html" data-start="37" data-duration="3" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="outro" class="clip" data-composition-id="outro" data-composition-src="compositions/09-outro.html" data-start="40" data-duration="5" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" data-variable-values='{"brand":"NETSENTINEL","closing":"Понимай свою сеть. Проверяй осознанно"}'></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
